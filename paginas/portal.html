@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal do Cliente</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">Shein · Portal do Cliente · 2026/02</p>
+
+    <h1>Olá, {{NOME}}!</h1>
+
+    <p>{{SETOR}} · quantidade {{QUANTIDADE}} · valores {{VALORES}} · nome do cliente: {{NOME}}</p>
+
+    <section class="resumo">
+      <div class="indicador">
+        total de pedidos
+        <strong>{{TOTAL_PEDIDOS}}</strong>
+      </div>
+
+      <div class="indicador">
+        valores
+        <strong>{{VALORES}}</strong>
+      </div>
+
+      <div class="indicador">
+        quantidade
+        <strong>{{QUANTIDADE}}</strong>
+      </div>
+    </section>
+
+    <h2>Cliente da loja</h2>
+
+    <div class="tabela">
+      <table>
+        <thead>
+          <tr>
+            <th>pedidos</th>
+            <th>P1</th>
+            <th>P2</th>
+            <th>média</th>
+            <th>Gastos</th>
+          </tr>
+        </thead>
+
+        <tbody>{{LINHAS}}</tbody>
+      </table>
+    </div>
+
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>

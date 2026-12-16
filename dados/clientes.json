@@ -1,0 +1,77 @@
+[
+    {
+        "codigo do cliente": "123456",
+        "senha": "gaby123",
+        "nome": "Eloá Silva",
+        "setor": "compraar roupas",
+        "total de pedidos": 4,
+        "pedidos": [
+            {
+                "nome": "shorts saia",
+                "pedido1": "short zara",
+                "pedido2": "shorts renner",
+                "gastos": 3908
+            },
+            {
+                "nome": "jaquetas",
+                "pedido1": 7.5,
+                "pedido2": 8,
+                "gastos": 457
+            },
+            {
+                "nome": "vestidos",
+                "pedido1": "vestido passeio",
+                "pedido2":"vestido de festa",
+                "gastos": 0
+            }
+        ]
+    },
+    {
+        "codigo do cliente": "2026002",
+        "senha": "654321",
+        "nome": "Bruno Oliveira",
+        "   setor": "decoração de casa",
+        "total de pedidos": 4,
+        "pedidos": [
+            {
+                "nome": "almofadas",
+                "pedido1": "almofada de pokemon",
+                "pedido2": "pelucia",
+                "gastos": 345
+            },
+            {
+                "nome": "cortinas",
+                "pedido1": 8,
+                "pedido2": 9,
+                "gastos": 90
+            },
+            {
+                "nome": "luminárias",
+                "pedido1": 7,
+                "pedido2": 8,
+                "gastos": 4
+            }
+        ]
+    },
+    {
+        "codigo do cliente": "2026003",
+        "senha": "abc123",
+        "nome": "Jasmine Costa",
+        "cliente.setor": "produtos de beleza",
+        "total de pedidos": 4,
+        "pedidos": [
+            {
+                "nome": "cremes",
+                "pedido1": 9,
+                "pedido2": 10,
+                "gastos": 0
+            },
+            {
+                "nome": "maquiagem",
+                "pedido1": 6,
+                "pedido2": 7,
+                "gastos": 3
+            }
+        ]
+    }
+]
