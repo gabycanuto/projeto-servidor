@@ -64,9 +64,7 @@ function gerarPortal(cliente) {
 
         let classe = "ok";
 
-        if (typeof media === "number" && media < 7) {
-            classe = "alerta";
-        }
+        
 
         linhas += `
         <tr>
@@ -74,7 +72,7 @@ function gerarPortal(cliente) {
             <td>${escaparHTML(d.pedido1)}</td>
             <td>${escaparHTML(d.pedido2)}</td>
             <td class="${classe}">
-                ${typeof media === "number" ? media.toFixed(2) : media}
+              
             </td>
             <td>${escaparHTML(d.gastos)}</td>
         </tr>`;
@@ -192,5 +190,5 @@ const servidor = http.createServer(function (requisicao, resposta) {
     resposta.end("Página não encontrada");
 });
 
-servidor.listen(3000, "127.0.0.1");
+servidor.listen(3000, "0.0.0.0");
 console.log("Servidor iniciado em http://localhost:3000");
